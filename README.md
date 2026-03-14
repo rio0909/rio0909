@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @rio0909
+- 👋 Hi, I’m rio0909
 - 👀 I’m interested in Ai
 - 🌱 I’m currently learning python
 - 💞️ I’m looking to collaborate on discord
