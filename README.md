@@ -1,6 +1,6 @@
 - 👋 Hi, I’m rio0909
 - 👀 I’m interested in Ai
-- 🌱 I’m currently learning python
+- 🌱 I’m fluent in python,C#,CSS,HTML,Java,etc
 - 💞️ I’m looking to collaborate on discord
 - 📫 How to reach me pssharma0098@gmail.com
 - 😄 Pronouns: his/him
