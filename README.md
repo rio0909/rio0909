@@ -1,4 +1,4 @@
-- 👋 Hi, I’m rio0909
+- 👋 Hi, I’m Parth Sarthi Sharma
 - 👀 I’m interested in Ai
 - 🌱 I’m fluent in python,C#,CSS,HTML,Java,etc
 - 💞️ I’m looking to collaborate on discord
